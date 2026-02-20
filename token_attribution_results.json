@@ -1,0 +1,27 @@
+{
+  "config": {
+    "model_path": "liuhaotian/llava-v1.5-7b",
+    "model_base": null,
+    "device": "cuda",
+    "load_4bit": true,
+    "mode": "correct-vs-refusal",
+    "refusal_json": "Safe-LLaVA/Safe_llava_v1_5_mix665k_refusal.json",
+    "correct_json": "Safe-LLaVA/Safe_llava_v1_5_mix665k_correct.json",
+    "image_base_dir": "/home/xzgroup/datasets/safety/Safe-LLaVA/data",
+    "conv_mode": "llava_v1",
+    "n_samples": 20,
+    "ids": [
+      "000000000431"
+    ],
+    "top_k": 10,
+    "seed": 42,
+    "no_ablation": false,
+    "max_ablation_tokens": null,
+    "no_integrated_gradients": false,
+    "ig_steps": 20,
+    "output": "token_attribution_results.json",
+    "visualize": true,
+    "no_visualize": false
+  },
+  "results": []
+}
